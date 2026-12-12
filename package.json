@@ -1,0 +1,47 @@
+{
+  "name": "elixir-parfumerie",
+  "private": true,
+  "packageManager": "npm@11.17.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "db": "node tools/db.mjs",
+    "db:reset": "node tools/db-reset.mjs",
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "start": "turbo start",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "migrate": "npm run migrate -w @elixir/backend",
+    "seed": "npm run seed -w @elixir/backend",
+    "assets": "node tools/build-catalog.mjs && node tools/gen-images.mjs",
+    "backend:dev": "turbo dev --filter=@elixir/backend",
+    "storefront:dev": "turbo dev --filter=@elixir/storefront",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@medusajs/eslint-plugin": "2.23.2",
+    "@playwright/test": "^1.66.0",
+    "ajv": "^8.13.0",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "eslint": "^9.39.4",
+    "jiti": "^2.7.0",
+    "prettier": "^3.2.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "turbo": "^2.0.14"
+  },
+  "workspaces": [
+    "apps/**",
+    "!apps/backend/.medusa/**"
+  ],
+  "overrides": {
+    "eslint": {
+      "ajv": "^6.12.4"
+    },
+    "@eslint/eslintrc": {
+      "ajv": "^6.12.4"
+    }
+  }
+}

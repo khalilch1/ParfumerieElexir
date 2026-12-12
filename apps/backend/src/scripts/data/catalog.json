@@ -1,0 +1,1590 @@
+{
+ "families": {
+  "Floral": {
+   "bg": "#F3E6E4",
+   "liquid": "#E9B7B2",
+   "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+  },
+  "Boisé": {
+   "bg": "#E8E2D3",
+   "liquid": "#B79A6A",
+   "text": "Des bois précieux, chauds et profonds, travaillés en transparence."
+  },
+  "Ambré & Oriental": {
+   "bg": "#EFE0C8",
+   "liquid": "#C98A3C",
+   "text": "Une signature enveloppante d'ambre, de résines et d'épices douces."
+  },
+  "Frais & Hespéridé": {
+   "bg": "#E6EDE0",
+   "liquid": "#D6DB8A",
+   "text": "Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée."
+  },
+  "Gourmand": {
+   "bg": "#EBDDD0",
+   "liquid": "#B9784A",
+   "text": "Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès."
+  },
+  "Cuir & Épicé": {
+   "bg": "#E2DAD2",
+   "liquid": "#7A4B35",
+   "text": "Un caractère affirmé, entre cuir fauve et épices rares."
+  }
+ },
+ "brands": [
+  "Elixir Maison",
+  "Atelier Noor",
+  "Domaine Atlas",
+  "Jardin de Fès",
+  "Maison Argan",
+  "Les Absolus du Sud"
+ ],
+ "concLabel": {
+  "EDT": "Eau de Toilette",
+  "EDP": "Eau de Parfum",
+  "Extrait": "Extrait de Parfum"
+ },
+ "products": [
+  {
+   "kind": "perfume",
+   "handle": "nuit-de-fes",
+   "title": "Nuit de Fès",
+   "brand": "Jardin de Fès",
+   "family": "Ambré & Oriental",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDP",
+    "Extrait"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Une nuit d'été dans les jardins de la médina.",
+   "ingredients": "Alcool de grain, parfum, eau. Safran, rose de Damas, oud, ambre.",
+   "notes": {
+    "top": [
+     "Safran",
+     "Bergamote"
+    ],
+    "heart": [
+     "Rose de Damas",
+     "Oud"
+    ],
+    "base": [
+     "Ambre gris",
+     "Musc blanc"
+    ]
+   },
+   "flags": [
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#EFE0C8",
+    "liquid": "#C98A3C",
+    "text": "Une signature enveloppante d'ambre, de résines et d'épices douces."
+   },
+   "rank": 0,
+   "description": "Une nuit d'été dans les jardins de la médina. Une signature enveloppante d'ambre, de résines et d'épices douces. Notes de tête : Safran, Bergamote. Notes de cœur : Rose de Damas, Oud. Notes de fond : Ambre gris, Musc blanc.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-NUITDEFE-EDP-30",
+     "price": 1320,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-NUITDEFE-EDP-50",
+     "price": 1890,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-NUITDEFE-EDP-100",
+     "price": 3120,
+     "weight": 400
+    },
+    {
+     "size": "30 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-NUITDEFE-EXTRAIT-30",
+     "price": 1980,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-NUITDEFE-EXTRAIT-50",
+     "price": 2840,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-NUITDEFE-EXTRAIT-100",
+     "price": 4680,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "fleur-d-oranger",
+   "title": "Fleur d'Oranger Absolue",
+   "brand": "Jardin de Fès",
+   "family": "Floral",
+   "gender": "Femme",
+   "concentrations": [
+    "EDT",
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "La fleur d'oranger de Fès, pure et solaire.",
+   "ingredients": "Alcool de grain, parfum, eau. Néroli, fleur d'oranger, jasmin.",
+   "notes": {
+    "top": [
+     "Néroli",
+     "Mandarine"
+    ],
+    "heart": [
+     "Fleur d'oranger",
+     "Jasmin sambac"
+    ],
+    "base": [
+     "Musc",
+     "Bois de cèdre"
+    ]
+   },
+   "flags": [
+    "new"
+   ],
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "rank": 1,
+   "description": "La fleur d'oranger de Fès, pure et solaire. Un bouquet délicat où la fleur s'exprime avec noblesse. Notes de tête : Néroli, Mandarine. Notes de cœur : Fleur d'oranger, Jasmin sambac. Notes de fond : Musc, Bois de cèdre.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDT",
+     "sku": "ELX-FLEURDOR-EDT-30",
+     "price": 700,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-FLEURDOR-EDT-50",
+     "price": 1000,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-FLEURDOR-EDT-100",
+     "price": 1650,
+     "weight": 400
+    },
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-FLEURDOR-EDP-30",
+     "price": 880,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-FLEURDOR-EDP-50",
+     "price": 1250,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-FLEURDOR-EDP-100",
+     "price": 2060,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "rose-de-damas",
+   "title": "Rose de Damas",
+   "brand": "Atelier Noor",
+   "family": "Floral",
+   "gender": "Femme",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "La rose dans toute sa splendeur veloutée.",
+   "ingredients": "Alcool de grain, parfum, eau. Rose, pivoine, patchouli.",
+   "notes": {
+    "top": [
+     "Litchi",
+     "Poivre rose"
+    ],
+    "heart": [
+     "Rose de Damas",
+     "Pivoine"
+    ],
+    "base": [
+     "Patchouli",
+     "Vanille"
+    ]
+   },
+   "flags": [
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "rank": 2,
+   "description": "La rose dans toute sa splendeur veloutée. Un bouquet délicat où la fleur s'exprime avec noblesse. Notes de tête : Litchi, Poivre rose. Notes de cœur : Rose de Damas, Pivoine. Notes de fond : Patchouli, Vanille.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-ROSEDEDA-EDP-30",
+     "price": 1040,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-ROSEDEDA-EDP-50",
+     "price": 1490,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-ROSEDEDA-EDP-100",
+     "price": 2460,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "oud-royal",
+   "title": "Oud Royal",
+   "brand": "Les Absolus du Sud",
+   "family": "Ambré & Oriental",
+   "gender": "Homme",
+   "concentrations": [
+    "EDP",
+    "Extrait"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "Le roi des bois, dans un écrin d'épices.",
+   "ingredients": "Alcool de grain, parfum. Oud, santal, ambre, safran.",
+   "notes": {
+    "top": [
+     "Cardamome",
+     "Safran"
+    ],
+    "heart": [
+     "Oud",
+     "Rose"
+    ],
+    "base": [
+     "Ambre",
+     "Santal",
+     "Cuir"
+    ]
+   },
+   "flags": [
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#EFE0C8",
+    "liquid": "#C98A3C",
+    "text": "Une signature enveloppante d'ambre, de résines et d'épices douces."
+   },
+   "rank": 3,
+   "description": "Le roi des bois, dans un écrin d'épices. Une signature enveloppante d'ambre, de résines et d'épices douces. Notes de tête : Cardamome, Safran. Notes de cœur : Oud, Rose. Notes de fond : Ambre, Santal, Cuir.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-OUDROYAL-EDP-50",
+     "price": 2650,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-OUDROYAL-EDP-100",
+     "price": 4370,
+     "weight": 400
+    },
+    {
+     "size": "50 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-OUDROYAL-EXTRAIT-50",
+     "price": 3980,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-OUDROYAL-EXTRAIT-100",
+     "price": 6560,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "cedre-atlas",
+   "title": "Cèdre de l'Atlas",
+   "brand": "Domaine Atlas",
+   "family": "Boisé",
+   "gender": "Homme",
+   "concentrations": [
+    "EDT",
+    "EDP"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "La forêt de cèdres du Moyen Atlas au petit matin.",
+   "ingredients": "Alcool de grain, parfum, eau. Cèdre, vétiver, genévrier.",
+   "notes": {
+    "top": [
+     "Genévrier",
+     "Citron"
+    ],
+    "heart": [
+     "Cèdre de l'Atlas",
+     "Vétiver"
+    ],
+    "base": [
+     "Mousse de chêne",
+     "Ambre"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#E8E2D3",
+    "liquid": "#B79A6A",
+    "text": "Des bois précieux, chauds et profonds, travaillés en transparence."
+   },
+   "rank": 4,
+   "description": "La forêt de cèdres du Moyen Atlas au petit matin. Des bois précieux, chauds et profonds, travaillés en transparence. Notes de tête : Genévrier, Citron. Notes de cœur : Cèdre de l'Atlas, Vétiver. Notes de fond : Mousse de chêne, Ambre.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-CEDREATL-EDT-50",
+     "price": 1110,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-CEDREATL-EDT-100",
+     "price": 1830,
+     "weight": 400
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-CEDREATL-EDP-50",
+     "price": 1390,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-CEDREATL-EDP-100",
+     "price": 2290,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "santal-blanc",
+   "title": "Santal Blanc",
+   "brand": "Elixir Maison",
+   "family": "Boisé",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Un santal lacté, doux comme une peau.",
+   "ingredients": "Alcool de grain, parfum. Santal, iris, musc.",
+   "notes": {
+    "top": [
+     "Cardamome",
+     "Poire"
+    ],
+    "heart": [
+     "Santal crémeux",
+     "Iris"
+    ],
+    "base": [
+     "Musc",
+     "Bois de cachemire"
+    ]
+   },
+   "flags": [
+    "new"
+   ],
+   "colors": {
+    "bg": "#E8E2D3",
+    "liquid": "#B79A6A",
+    "text": "Des bois précieux, chauds et profonds, travaillés en transparence."
+   },
+   "rank": 5,
+   "description": "Un santal lacté, doux comme une peau. Des bois précieux, chauds et profonds, travaillés en transparence. Notes de tête : Cardamome, Poire. Notes de cœur : Santal crémeux, Iris. Notes de fond : Musc, Bois de cachemire.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-SANTALBL-EDP-30",
+     "price": 1180,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-SANTALBL-EDP-50",
+     "price": 1690,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-SANTALBL-EDP-100",
+     "price": 2790,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "ambre-sahara",
+   "title": "Ambre Sahara",
+   "brand": "Domaine Atlas",
+   "family": "Ambré & Oriental",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDP",
+    "Extrait"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "Les dunes au coucher du soleil, chaudes et dorées.",
+   "ingredients": "Alcool de grain, parfum. Labdanum, encens, benjoin, ambre.",
+   "notes": {
+    "top": [
+     "Encens",
+     "Orange sanguine"
+    ],
+    "heart": [
+     "Labdanum",
+     "Cannelle"
+    ],
+    "base": [
+     "Ambre",
+     "Benjoin"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#EFE0C8",
+    "liquid": "#C98A3C",
+    "text": "Une signature enveloppante d'ambre, de résines et d'épices douces."
+   },
+   "rank": 6,
+   "description": "Les dunes au coucher du soleil, chaudes et dorées. Une signature enveloppante d'ambre, de résines et d'épices douces. Notes de tête : Encens, Orange sanguine. Notes de cœur : Labdanum, Cannelle. Notes de fond : Ambre, Benjoin.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-AMBRESAH-EDP-50",
+     "price": 1790,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-AMBRESAH-EDP-100",
+     "price": 2950,
+     "weight": 400
+    },
+    {
+     "size": "50 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-AMBRESAH-EXTRAIT-50",
+     "price": 2690,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-AMBRESAH-EXTRAIT-100",
+     "price": 4430,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "agrumes-d-essaouira",
+   "title": "Agrumes d'Essaouira",
+   "brand": "Maison Argan",
+   "family": "Frais & Hespéridé",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDT"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "L'air marin et les agrumes du Sud.",
+   "ingredients": "Alcool de grain, parfum, eau. Citron, bergamote, thé vert.",
+   "notes": {
+    "top": [
+     "Citron",
+     "Bergamote",
+     "Pamplemousse"
+    ],
+    "heart": [
+     "Thé vert",
+     "Menthe"
+    ],
+    "base": [
+     "Musc blanc",
+     "Vétiver"
+    ]
+   },
+   "flags": [
+    "new",
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#E6EDE0",
+    "liquid": "#D6DB8A",
+    "text": "Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée."
+   },
+   "rank": 7,
+   "description": "L'air marin et les agrumes du Sud. Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée. Notes de tête : Citron, Bergamote, Pamplemousse. Notes de cœur : Thé vert, Menthe. Notes de fond : Musc blanc, Vétiver.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDT",
+     "sku": "ELX-AGRUMESD-EDT-30",
+     "price": 550,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-AGRUMESD-EDT-50",
+     "price": 790,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-AGRUMESD-EDT-100",
+     "price": 1310,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "figue-de-taroudant",
+   "title": "Figue de Taroudant",
+   "brand": "Maison Argan",
+   "family": "Frais & Hespéridé",
+   "gender": "Femme",
+   "concentrations": [
+    "EDT",
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Une figue lactée et verte, gorgée de soleil.",
+   "ingredients": "Alcool de grain, parfum, eau. Figue, coco, cèdre.",
+   "notes": {
+    "top": [
+     "Figue verte",
+     "Bergamote"
+    ],
+    "heart": [
+     "Feuille de figuier",
+     "Coco"
+    ],
+    "base": [
+     "Bois de cèdre",
+     "Musc"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#E6EDE0",
+    "liquid": "#D6DB8A",
+    "text": "Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée."
+   },
+   "rank": 8,
+   "description": "Une figue lactée et verte, gorgée de soleil. Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée. Notes de tête : Figue verte, Bergamote. Notes de cœur : Feuille de figuier, Coco. Notes de fond : Bois de cèdre, Musc.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDT",
+     "sku": "ELX-FIGUEDET-EDT-30",
+     "price": 640,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-FIGUEDET-EDT-50",
+     "price": 920,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-FIGUEDET-EDT-100",
+     "price": 1520,
+     "weight": 400
+    },
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-FIGUEDET-EDP-30",
+     "price": 810,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-FIGUEDET-EDP-50",
+     "price": 1150,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-FIGUEDET-EDP-100",
+     "price": 1900,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "vanille-d-argan",
+   "title": "Vanille d'Argan",
+   "brand": "Maison Argan",
+   "family": "Gourmand",
+   "gender": "Femme",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Une vanille veloutée, enrichie d'huile d'argan.",
+   "ingredients": "Alcool de grain, parfum. Vanille, argan, fève tonka.",
+   "notes": {
+    "top": [
+     "Amande",
+     "Poire"
+    ],
+    "heart": [
+     "Vanille de Madagascar",
+     "Huile d'argan"
+    ],
+    "base": [
+     "Tonka",
+     "Praliné"
+    ]
+   },
+   "flags": [
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#EBDDD0",
+    "liquid": "#B9784A",
+    "text": "Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès."
+   },
+   "rank": 9,
+   "description": "Une vanille veloutée, enrichie d'huile d'argan. Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès. Notes de tête : Amande, Poire. Notes de cœur : Vanille de Madagascar, Huile d'argan. Notes de fond : Tonka, Praliné.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-VANILLED-EDP-30",
+     "price": 940,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-VANILLED-EDP-50",
+     "price": 1350,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-VANILLED-EDP-100",
+     "price": 2230,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "cafe-noir",
+   "title": "Café Noir",
+   "brand": "Atelier Noor",
+   "family": "Gourmand",
+   "gender": "Homme",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "Un expresso serré, sombre et addictif.",
+   "ingredients": "Alcool de grain, parfum. Café, cacao, vanille, cuir.",
+   "notes": {
+    "top": [
+     "Café torréfié",
+     "Cardamome"
+    ],
+    "heart": [
+     "Cacao",
+     "Cannelle"
+    ],
+    "base": [
+     "Vanille",
+     "Cuir"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#EBDDD0",
+    "liquid": "#B9784A",
+    "text": "Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès."
+   },
+   "rank": 10,
+   "description": "Un expresso serré, sombre et addictif. Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès. Notes de tête : Café torréfié, Cardamome. Notes de cœur : Cacao, Cannelle. Notes de fond : Vanille, Cuir.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-CAFENOIR-EDP-50",
+     "price": 1450,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-CAFENOIR-EDP-100",
+     "price": 2390,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "cuir-de-marrakech",
+   "title": "Cuir de Marrakech",
+   "brand": "Les Absolus du Sud",
+   "family": "Cuir & Épicé",
+   "gender": "Homme",
+   "concentrations": [
+    "EDP",
+    "Extrait"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "Les tanneries ocres, la peau, l'épice, la chaleur.",
+   "ingredients": "Alcool de grain, parfum. Cuir, safran, poivre, oud.",
+   "notes": {
+    "top": [
+     "Safran",
+     "Poivre noir"
+    ],
+    "heart": [
+     "Cuir fauve",
+     "Cumin"
+    ],
+    "base": [
+     "Oud",
+     "Ambre"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#E2DAD2",
+    "liquid": "#7A4B35",
+    "text": "Un caractère affirmé, entre cuir fauve et épices rares."
+   },
+   "rank": 11,
+   "description": "Les tanneries ocres, la peau, l'épice, la chaleur. Un caractère affirmé, entre cuir fauve et épices rares. Notes de tête : Safran, Poivre noir. Notes de cœur : Cuir fauve, Cumin. Notes de fond : Oud, Ambre.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-CUIRDEMA-EDP-50",
+     "price": 2150,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-CUIRDEMA-EDP-100",
+     "price": 3550,
+     "weight": 400
+    },
+    {
+     "size": "50 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-CUIRDEMA-EXTRAIT-50",
+     "price": 3230,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-CUIRDEMA-EXTRAIT-100",
+     "price": 5320,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "poivre-et-safran",
+   "title": "Poivre & Safran",
+   "brand": "Elixir Maison",
+   "family": "Cuir & Épicé",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Le contraste précieux des épices et de l'iris.",
+   "ingredients": "Alcool de grain, parfum. Safran, poivre, iris.",
+   "notes": {
+    "top": [
+     "Poivre rose",
+     "Safran"
+    ],
+    "heart": [
+     "Iris",
+     "Cuir"
+    ],
+    "base": [
+     "Bois sec",
+     "Ambre"
+    ]
+   },
+   "flags": [
+    "new"
+   ],
+   "colors": {
+    "bg": "#E2DAD2",
+    "liquid": "#7A4B35",
+    "text": "Un caractère affirmé, entre cuir fauve et épices rares."
+   },
+   "rank": 12,
+   "description": "Le contraste précieux des épices et de l'iris. Un caractère affirmé, entre cuir fauve et épices rares. Notes de tête : Poivre rose, Safran. Notes de cœur : Iris, Cuir. Notes de fond : Bois sec, Ambre.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-POIVREET-EDP-30",
+     "price": 1110,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-POIVREET-EDP-50",
+     "price": 1590,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-POIVREET-EDP-100",
+     "price": 2620,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "jasmin-de-nuit",
+   "title": "Jasmin de Nuit",
+   "brand": "Atelier Noor",
+   "family": "Floral",
+   "gender": "Femme",
+   "concentrations": [
+    "EDP",
+    "Extrait"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Un jasmin capiteux qui s'ouvre à la tombée du jour.",
+   "ingredients": "Alcool de grain, parfum. Jasmin, tubéreuse, musc.",
+   "notes": {
+    "top": [
+     "Mandarine",
+     "Fleur de tiaré"
+    ],
+    "heart": [
+     "Jasmin sambac",
+     "Tubéreuse"
+    ],
+    "base": [
+     "Musc",
+     "Vanille"
+    ]
+   },
+   "flags": [
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "rank": 13,
+   "description": "Un jasmin capiteux qui s'ouvre à la tombée du jour. Un bouquet délicat où la fleur s'exprime avec noblesse. Notes de tête : Mandarine, Fleur de tiaré. Notes de cœur : Jasmin sambac, Tubéreuse. Notes de fond : Musc, Vanille.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-JASMINDE-EDP-30",
+     "price": 1090,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-JASMINDE-EDP-50",
+     "price": 1550,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-JASMINDE-EDP-100",
+     "price": 2560,
+     "weight": 400
+    },
+    {
+     "size": "30 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-JASMINDE-EXTRAIT-30",
+     "price": 1630,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-JASMINDE-EXTRAIT-50",
+     "price": 2330,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-JASMINDE-EXTRAIT-100",
+     "price": 3840,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "iris-poudre",
+   "title": "Iris Poudré",
+   "brand": "Elixir Maison",
+   "family": "Floral",
+   "gender": "Femme",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Une poudre d'iris à la douceur de cachemire.",
+   "ingredients": "Alcool de grain, parfum. Iris, rose, santal.",
+   "notes": {
+    "top": [
+     "Aldéhydes",
+     "Bergamote"
+    ],
+    "heart": [
+     "Iris de Florence",
+     "Rose"
+    ],
+    "base": [
+     "Musc",
+     "Bois de santal"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "rank": 14,
+   "description": "Une poudre d'iris à la douceur de cachemire. Un bouquet délicat où la fleur s'exprime avec noblesse. Notes de tête : Aldéhydes, Bergamote. Notes de cœur : Iris de Florence, Rose. Notes de fond : Musc, Bois de santal.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-IRISPOUD-EDP-30",
+     "price": 1230,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-IRISPOUD-EDP-50",
+     "price": 1750,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-IRISPOUD-EDP-100",
+     "price": 2890,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "the-a-la-menthe",
+   "title": "Thé à la Menthe",
+   "brand": "Jardin de Fès",
+   "family": "Frais & Hespéridé",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDT"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Le rituel du thé, transposé en parfum.",
+   "ingredients": "Alcool de grain, parfum, eau. Menthe, thé, gingembre.",
+   "notes": {
+    "top": [
+     "Menthe nanah",
+     "Citron vert"
+    ],
+    "heart": [
+     "Thé vert",
+     "Gingembre"
+    ],
+    "base": [
+     "Musc blanc",
+     "Cèdre"
+    ]
+   },
+   "flags": [
+    "bestseller"
+   ],
+   "colors": {
+    "bg": "#E6EDE0",
+    "liquid": "#D6DB8A",
+    "text": "Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée."
+   },
+   "rank": 15,
+   "description": "Le rituel du thé, transposé en parfum. Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée. Notes de tête : Menthe nanah, Citron vert. Notes de cœur : Thé vert, Gingembre. Notes de fond : Musc blanc, Cèdre.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDT",
+     "sku": "ELX-THEALAME-EDT-30",
+     "price": 530,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-THEALAME-EDT-50",
+     "price": 760,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-THEALAME-EDT-100",
+     "price": 1250,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "bois-de-thuya",
+   "title": "Bois de Thuya",
+   "brand": "Domaine Atlas",
+   "family": "Boisé",
+   "gender": "Homme",
+   "concentrations": [
+    "EDT",
+    "EDP"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "Le thuya d'Essaouira, bois sculpté et résineux.",
+   "ingredients": "Alcool de grain, parfum, eau. Thuya, cyprès, vétiver.",
+   "notes": {
+    "top": [
+     "Bergamote",
+     "Poivre"
+    ],
+    "heart": [
+     "Thuya",
+     "Cyprès"
+    ],
+    "base": [
+     "Vétiver",
+     "Ambre"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#E8E2D3",
+    "liquid": "#B79A6A",
+    "text": "Des bois précieux, chauds et profonds, travaillés en transparence."
+   },
+   "rank": 16,
+   "description": "Le thuya d'Essaouira, bois sculpté et résineux. Des bois précieux, chauds et profonds, travaillés en transparence. Notes de tête : Bergamote, Poivre. Notes de cœur : Thuya, Cyprès. Notes de fond : Vétiver, Ambre.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-BOISDETH-EDT-50",
+     "price": 1080,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-BOISDETH-EDT-100",
+     "price": 1780,
+     "weight": 400
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-BOISDETH-EDP-50",
+     "price": 1350,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-BOISDETH-EDP-100",
+     "price": 2230,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "miel-de-l-atlas",
+   "title": "Miel de l'Atlas",
+   "brand": "Maison Argan",
+   "family": "Gourmand",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Le miel de montagne, doré et sauvage.",
+   "ingredients": "Alcool de grain, parfum. Miel, safran, cire d'abeille.",
+   "notes": {
+    "top": [
+     "Safran",
+     "Orange"
+    ],
+    "heart": [
+     "Miel",
+     "Fleur d'oranger"
+    ],
+    "base": [
+     "Cire d'abeille",
+     "Ambre"
+    ]
+   },
+   "flags": [
+    "new"
+   ],
+   "colors": {
+    "bg": "#EBDDD0",
+    "liquid": "#B9784A",
+    "text": "Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès."
+   },
+   "rank": 17,
+   "description": "Le miel de montagne, doré et sauvage. Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès. Notes de tête : Safran, Orange. Notes de cœur : Miel, Fleur d'oranger. Notes de fond : Cire d'abeille, Ambre.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-MIELDELA-EDP-30",
+     "price": 1040,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-MIELDELA-EDP-50",
+     "price": 1490,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-MIELDELA-EDP-100",
+     "price": 2460,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "encens-et-myrrhe",
+   "title": "Encens & Myrrhe",
+   "brand": "Les Absolus du Sud",
+   "family": "Ambré & Oriental",
+   "gender": "Mixte",
+   "concentrations": [
+    "EDP",
+    "Extrait"
+   ],
+   "sizes": [
+    50,
+    100
+   ],
+   "tagline": "Une prière de fumées sacrées.",
+   "ingredients": "Alcool de grain, parfum. Encens, myrrhe, labdanum, benjoin.",
+   "notes": {
+    "top": [
+     "Encens",
+     "Poivre rose"
+    ],
+    "heart": [
+     "Myrrhe",
+     "Labdanum"
+    ],
+    "base": [
+     "Benjoin",
+     "Santal"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#EFE0C8",
+    "liquid": "#C98A3C",
+    "text": "Une signature enveloppante d'ambre, de résines et d'épices douces."
+   },
+   "rank": 18,
+   "description": "Une prière de fumées sacrées. Une signature enveloppante d'ambre, de résines et d'épices douces. Notes de tête : Encens, Poivre rose. Notes de cœur : Myrrhe, Labdanum. Notes de fond : Benjoin, Santal.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-ENCENSET-EDP-50",
+     "price": 2250,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-ENCENSET-EDP-100",
+     "price": 3710,
+     "weight": 400
+    },
+    {
+     "size": "50 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-ENCENSET-EXTRAIT-50",
+     "price": 3380,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "Extrait",
+     "sku": "ELX-ENCENSET-EXTRAIT-100",
+     "price": 5570,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "perfume",
+   "handle": "pivoine-de-printemps",
+   "title": "Pivoine de Printemps",
+   "brand": "Elixir Maison",
+   "family": "Floral",
+   "gender": "Femme",
+   "concentrations": [
+    "EDT",
+    "EDP"
+   ],
+   "sizes": [
+    30,
+    50,
+    100
+   ],
+   "tagline": "Un premier matin de printemps dans le jardin.",
+   "ingredients": "Alcool de grain, parfum, eau. Pivoine, freesia, musc.",
+   "notes": {
+    "top": [
+     "Pamplemousse",
+     "Pomme"
+    ],
+    "heart": [
+     "Pivoine",
+     "Freesia"
+    ],
+    "base": [
+     "Musc blanc",
+     "Cèdre"
+    ]
+   },
+   "flags": [],
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "rank": 19,
+   "description": "Un premier matin de printemps dans le jardin. Un bouquet délicat où la fleur s'exprime avec noblesse. Notes de tête : Pamplemousse, Pomme. Notes de cœur : Pivoine, Freesia. Notes de fond : Musc blanc, Cèdre.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "concentration": "EDT",
+     "sku": "ELX-PIVOINED-EDT-30",
+     "price": 670,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDT",
+     "sku": "ELX-PIVOINED-EDT-50",
+     "price": 950,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDT",
+     "sku": "ELX-PIVOINED-EDT-100",
+     "price": 1570,
+     "weight": 400
+    },
+    {
+     "size": "30 ml",
+     "concentration": "EDP",
+     "sku": "ELX-PIVOINED-EDP-30",
+     "price": 830,
+     "weight": 246
+    },
+    {
+     "size": "50 ml",
+     "concentration": "EDP",
+     "sku": "ELX-PIVOINED-EDP-50",
+     "price": 1190,
+     "weight": 290
+    },
+    {
+     "size": "100 ml",
+     "concentration": "EDP",
+     "sku": "ELX-PIVOINED-EDP-100",
+     "price": 1960,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "kind": "gift",
+   "handle": "coffret-decouverte",
+   "title": "Coffret Découverte",
+   "brand": "Elixir Maison",
+   "tagline": "Cinq signatures en flacons de 10 ml.",
+   "price": 690,
+   "family": "Coffrets",
+   "colors": {
+    "bg": "#E8E2D3",
+    "liquid": "#B79A6A",
+    "text": "Des bois précieux, chauds et profonds, travaillés en transparence."
+   },
+   "flags": [
+    "new"
+   ]
+  },
+  {
+   "kind": "gift",
+   "handle": "coffret-orient",
+   "title": "Coffret Orient",
+   "brand": "Les Absolus du Sud",
+   "tagline": "Oud Royal 50 ml, Encens & Myrrhe 10 ml, bougie parfumée.",
+   "price": 3190,
+   "family": "Coffrets",
+   "colors": {
+    "bg": "#EFE0C8",
+    "liquid": "#C98A3C",
+    "text": "Une signature enveloppante d'ambre, de résines et d'épices douces."
+   },
+   "flags": [
+    "bestseller"
+   ]
+  },
+  {
+   "kind": "gift",
+   "handle": "coffret-jardin",
+   "title": "Coffret Jardin",
+   "brand": "Jardin de Fès",
+   "tagline": "Fleur d'Oranger 50 ml et crème parfumée pour le corps.",
+   "price": 1790,
+   "family": "Coffrets",
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "flags": []
+  },
+  {
+   "kind": "gift",
+   "handle": "coffret-prestige",
+   "title": "Coffret Prestige",
+   "brand": "Elixir Maison",
+   "tagline": "Trois flacons de 30 ml dans un écrin gravé.",
+   "price": 2490,
+   "family": "Coffrets",
+   "colors": {
+    "bg": "#E2DAD2",
+    "liquid": "#7A4B35",
+    "text": "Un caractère affirmé, entre cuir fauve et épices rares."
+   },
+   "flags": [
+    "bestseller"
+   ]
+  },
+  {
+   "kind": "gift",
+   "handle": "echantillon-signature",
+   "title": "Échantillon Signature (2 ml)",
+   "brand": "Elixir Maison",
+   "tagline": "Un échantillon au choix, déductible de votre première commande.",
+   "price": 40,
+   "family": "Échantillons",
+   "colors": {
+    "bg": "#E6EDE0",
+    "liquid": "#D6DB8A",
+    "text": "Une fraîcheur lumineuse, vibrante comme un matin de Méditerranée."
+   },
+   "flags": []
+  },
+  {
+   "kind": "gift",
+   "handle": "set-echantillons",
+   "title": "Set de 6 Échantillons",
+   "brand": "Elixir Maison",
+   "tagline": "Six échantillons de 2 ml pour trouver votre parfum.",
+   "price": 190,
+   "family": "Échantillons",
+   "colors": {
+    "bg": "#EBDDD0",
+    "liquid": "#B9784A",
+    "text": "Une gourmandise sophistiquée, sensuelle sans jamais être sucrée à l'excès."
+   },
+   "flags": []
+  },
+  {
+   "kind": "gift",
+   "handle": "carte-cadeau",
+   "title": "Carte Cadeau Elixir",
+   "brand": "Elixir Maison",
+   "tagline": "Offrez le choix : une carte cadeau à valeur libre.",
+   "price": 500,
+   "family": "Coffrets",
+   "colors": {
+    "bg": "#F3E6E4",
+    "liquid": "#E9B7B2",
+    "text": "Un bouquet délicat où la fleur s'exprime avec noblesse."
+   },
+   "flags": [],
+   "giftcard": true
+  }
+ ]
+}
