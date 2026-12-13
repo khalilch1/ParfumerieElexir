@@ -4,6 +4,7 @@ databases:
   - name: elixir-db
     databaseName: elixir
     user: elixir
+    region: frankfurt       # même région que l’API, sinon le nom interne est introuvable
     plan: basic-256mb        # le plan « free » expire au bout de 30 jours
 
 services:
