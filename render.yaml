@@ -12,11 +12,11 @@ services:
     runtime: node
     plan: starter            # Medusa a besoin d'au moins 512 Mo de RAM
     region: frankfurt
+    # Pas de npm install dans .medusa/server : il réutilise les modules installés à la racine.
     buildCommand: >-
       npm ci --include=dev &&
       npm run build -w @elixir/backend &&
-      cp -r apps/backend/static apps/backend/.medusa/server/static &&
-      cd apps/backend/.medusa/server && npm install --include=dev
+      cp -r apps/backend/static apps/backend/.medusa/server/static
     startCommand: cd apps/backend/.medusa/server && npx medusa db:migrate --execute-all-search && npx medusa start
     healthCheckPath: /health
     envVars:
